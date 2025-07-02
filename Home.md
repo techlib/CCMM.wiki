@@ -9,4 +9,9 @@ The CCMM can be extended with subject-specific descriptive elements for use in s
 
 [Main repo for the CCMM](https://github.com/techlib/CCMM/)  
 
-[Vocabularies used in the model](https://github.com/techlib/CCMM-V)
+[Controlled vocabularies used in the model](https://github.com/techlib/CCMM-controlled-vocab)
+
+
+>If you have feedback, please leave it in the related repository as an issue.
+
+>If you have questions, please contact metadata@techlib.cz.
