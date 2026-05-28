@@ -14,7 +14,7 @@ The CCMM model is licensed under [CC BY](https://creativecommons.org/licenses/by
 
 [Utilities for the CCMM](https://github.com/techlib/CCMM-utils/) 
 
-[Crosswalks and Transformations: CCMM and DataCite (work-in-progress)](https://github.com/techlib/CCMM-DataCite-mappings)  
+[Crosswalks and Transformations: CCMM and DataCite](https://github.com/techlib/CCMM-DataCite-mappings)  
 
 
 >If you have feedback, please leave it in the related repository as an issue.
